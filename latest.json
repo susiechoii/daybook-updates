@@ -1,7 +1,7 @@
 {
-  "version": "1.3.5",
-  "date": "2026-11-10",
-  "notes": "Daybook now runs on Macs.",
-  "bundle": "daybook-1.3.5.bin",
-  "signature": "XorHTuTCiyQuRkHTjw5+D1YLEr/+Wsi6aCIzqsC6sXww6gmyLFegQov8ZrH9D5MhqLEv1IC5DXht4kZ3D9d2DA=="
+  "version": "1.3.6",
+  "date": "2026-11-16",
+  "notes": "Status tags stay on one line.",
+  "bundle": "daybook-1.3.6.bin",
+  "signature": "rT7NRlWMY+p5GMSwW/crc+I/3Gqb20B3sIhzLPYInG/Ez2oHlzQv2t5zxhoIyd5rQhInP/wiE92VmpYBfdU6BA=="
 }
