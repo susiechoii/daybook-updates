@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.3.11",
+    "date": "2026-12-28",
+    "notes": "Fixed missing lines in Corporate report PDFs, and the Settings menu highlight now slides."
+  },
+  {
     "version": "1.3.10",
     "date": "2026-12-28",
     "notes": "Settings is reorganized into tabs, with its own Updates tab."
