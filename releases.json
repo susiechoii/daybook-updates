@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.3.8",
+    "date": "2026-12-28",
+    "notes": "A cleaner, flatter look across the app, redesigned report styles, one-line report updates and a simpler Settings page."
+  },
+  {
     "version": "1.3.7",
     "date": "2026-12-28",
     "notes": "Fixed dropdown arrows overlapping text, small-window layouts for Month and Review, dark mode contrast, and the Undo button on older messages."
