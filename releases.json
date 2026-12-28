@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.4.0",
+    "date": "2026-12-28",
+    "notes": "Text lines up properly across the app and in every report style, with tidier charts and tables in reports."
+  },
+  {
     "version": "1.3.11",
     "date": "2026-12-28",
     "notes": "Fixed missing lines in Corporate report PDFs, and the Settings menu highlight now slides."

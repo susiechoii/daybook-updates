@@ -1,7 +1,7 @@
 {
-  "version": "1.3.11",
+  "version": "1.4.0",
   "date": "2026-12-28",
-  "notes": "Fixed missing lines in Corporate report PDFs, and the Settings menu highlight now slides.",
-  "bundle": "daybook-1.3.11.bin",
-  "signature": "QXtOcpRZ/Aj1Nj8mYMEu2Dw5vtH2hHeN4g1qRf+jgfgo1x9K8ITxBok0kn8/mSwu6Ab4+vI8+oiZ16tZv9eDDQ=="
+  "notes": "Text lines up properly across the app and in every report style, with tidier charts and tables in reports.",
+  "bundle": "daybook-1.4.0.bin",
+  "signature": "9NlS5K9iyx6HqRjoD1UxPVnuZucmmgjDii7QTSRqcUzb8QuO2oqSJ76icj/T5bSAbxpRA8LE11KKxrlx5MnlCQ=="
 }
