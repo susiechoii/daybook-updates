@@ -1,7 +1,7 @@
 {
-  "version": "1.3.8",
+  "version": "1.3.9",
   "date": "2026-12-28",
-  "notes": "A cleaner, flatter look across the app, redesigned report styles, one-line report updates and a simpler Settings page.",
-  "bundle": "daybook-1.3.8.bin",
-  "signature": "2ZhyINM413sazDA5zMnW2/EMclCtXfc013C4U9v7XiTPPC+iuPWRkTGhd2lxx3szWemEwWP3kyzIwZxDMGoTBw=="
+  "notes": "Cleaner action items in Corporate reports, and the side menu marker now slides between pages.",
+  "bundle": "daybook-1.3.9.bin",
+  "signature": "VUDQD8915k/41QC7YYNx8BR2NUkE9AAbu6qDJcyxjVFTjpxzIcIFPL7MPiaRJGrb7UFfDi0xQiGVosB+Sdx5DQ=="
 }
