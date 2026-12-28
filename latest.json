@@ -1,7 +1,7 @@
 {
-  "version": "1.3.9",
+  "version": "1.3.10",
   "date": "2026-12-28",
-  "notes": "Cleaner action items in Corporate reports, and the side menu marker now slides between pages.",
-  "bundle": "daybook-1.3.9.bin",
-  "signature": "VUDQD8915k/41QC7YYNx8BR2NUkE9AAbu6qDJcyxjVFTjpxzIcIFPL7MPiaRJGrb7UFfDi0xQiGVosB+Sdx5DQ=="
+  "notes": "Settings is reorganized into tabs, with its own Updates tab.",
+  "bundle": "daybook-1.3.10.bin",
+  "signature": "Sy7lr/5tCX8tMqprTOUME+5CJqTIXYdEo2BeSdAGZ9kpYBzyX1t9loCDFlAFy4L+51gSUMMq3XXgPmqvD7EUAQ=="
 }
